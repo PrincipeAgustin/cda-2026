@@ -31,6 +31,8 @@ dev = [
     "nbformat>=5.10",
     "pytest>=8.3",
 ]
+# Regenera los capítulos del recorrido SDR desde su guion (presentacion/generador).
+presentacion = ["markdown-it-py>=3.0"]
 
 [build-system]
 requires = ["uv_build>=0.8,<0.14"]

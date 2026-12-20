@@ -1,0 +1,13 @@
+{
+  "carpeta": "outputs/sdr/recuperado/20261214_214944_audio_hw",
+  "muestras_16k": 2400799,
+  "segundos": 150.0499375,
+  "desfase_muestras": 0,
+  "snr_enlace_db": Infinity,
+  "snr_cuantizacion_db": 84.38993978869264,
+  "snr_punta_a_punta_48k_db": 67.0553224896391,
+  "snr_solo_remuestreo_db": 67.13390433174911,
+  "senal_rms_dbfs": -15.328439906168345,
+  "error_cuantizacion_rms_dbfs": -99.718379694861,
+  "error_cuantizacion_pico_dbfs": -90.33325600778241
+}

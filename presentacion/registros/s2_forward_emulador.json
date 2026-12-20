@@ -1,0 +1,52 @@
+{
+  "modo": "sim-medido",
+  "frecuencia_hz": 915000000.0,
+  "muestreo_hz": 2560000,
+  "ganancia_rx_db": 60,
+  "backoff_db": 0,
+  "semilla_canal": 1,
+  "semilla_bits": 7,
+  "bloque_bits": 2048,
+  "mediciones": [
+    {
+      "bufer_muestras": 262144,
+      "ganancia_tx_db": -10,
+      "tramas": 50,
+      "detectadas": 29,
+      "errores": 0,
+      "bits": 59392,
+      "ber": 0.0,
+      "ebn0_evm_db": 34.62608610739554
+    },
+    {
+      "bufer_muestras": 262144,
+      "ganancia_tx_db": -55,
+      "tramas": 50,
+      "detectadas": 29,
+      "errores": 1,
+      "bits": 59392,
+      "ber": 1.683728448275862e-05,
+      "ebn0_evm_db": 11.159928859633302
+    },
+    {
+      "bufer_muestras": 524288,
+      "ganancia_tx_db": -10,
+      "tramas": 50,
+      "detectadas": 50,
+      "errores": 0,
+      "bits": 102400,
+      "ber": 0.0,
+      "ebn0_evm_db": 34.075860813652305
+    },
+    {
+      "bufer_muestras": 524288,
+      "ganancia_tx_db": -55,
+      "tramas": 50,
+      "detectadas": 50,
+      "errores": 1,
+      "bits": 102400,
+      "ber": 9.765625e-06,
+      "ebn0_evm_db": 11.128648319613099
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Recorrido SDR · Emulador y banco</title>
+</head>
+<body>
+<p><a id="continuar" href="recorrido-rober-orbitador.html?etapa=sdr&amp;vista=estudio">Abrir el recorrido 3D SDR</a></p>
+<script>
+const entrada=new URLSearchParams(location.search);
+const destino=new URL(document.getElementById("continuar").href);
+const man=entrada.get("enlace")==="man";
+destino.searchParams.set("escenario",man?"texto":"audio");
+const cap=/^#cap-(\d+)$/.exec(location.hash)?.[1];
+if(cap)destino.searchParams.set("cap",cap);
+if(!cap&&entrada.get("etapa")==="comparativa")destino.searchParams.set("cap","25");
+document.getElementById("continuar").href=destino;
+location.replace(destino);
+</script>
+</body>
+</html>

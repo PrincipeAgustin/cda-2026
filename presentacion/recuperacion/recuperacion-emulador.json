@@ -1,0 +1,33 @@
+{
+  "modo": "sim-medido",
+  "seed": 1,
+  "frecuencia_hz": 915000000,
+  "ganancia_tx_db": -10,
+  "ganancia_rx_db": 60,
+  "recorte_audio_s": [
+    42,
+    45
+  ],
+  "archivos": {
+    "texto": {
+      "bits": 1800,
+      "errores_finales": 0,
+      "paquetes_recibidos": 1,
+      "paquetes_totales": 1,
+      "lecturas": 1,
+      "crc_rechazados": 0,
+      "sha256_bits_tx": "a627f59af98d3ff4c597c7e99982cf1b4b7a615b1b3a044042a23a8f7a045891",
+      "sha256_bits_rx": "a627f59af98d3ff4c597c7e99982cf1b4b7a615b1b3a044042a23a8f7a045891"
+    },
+    "audio": {
+      "bits": 768000,
+      "errores_finales": 0,
+      "paquetes_recibidos": 800,
+      "paquetes_totales": 800,
+      "lecturas": 299,
+      "crc_rechazados": 6,
+      "sha256_bits_tx": "383d3124b44dae047b586c3df7ad576e007df1e03df505b20a86564b959b2dba",
+      "sha256_bits_rx": "383d3124b44dae047b586c3df7ad576e007df1e03df505b20a86564b959b2dba"
+    }
+  }
+}

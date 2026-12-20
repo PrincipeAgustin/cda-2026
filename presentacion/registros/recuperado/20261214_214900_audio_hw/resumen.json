@@ -1,0 +1,22 @@
+{
+  "fuente": "audio",
+  "modo": "hw",
+  "fecha": "20261214_214900",
+  "fc": 915000000.0,
+  "ganancia_tx_db": -10.0,
+  "ganancia_rx_db": 60.0,
+  "rx_buffer": 32768,
+  "bits_enviados": 2560000,
+  "paquetes_recibidos": 2667,
+  "paquetes_total": 2667,
+  "completo": true,
+  "lecturas": 675,
+  "crc_fallidos": 2,
+  "segundos": 30.91826968699752,
+  "bits_utiles_por_s": 82798.9413998996,
+  "ebn0_evm_db": 22.711578572740763,
+  "captura": "20261214_214900_recuperar_audio",
+  "errores": 0,
+  "ber": 0.0,
+  "snr_audio_db": Infinity
+}

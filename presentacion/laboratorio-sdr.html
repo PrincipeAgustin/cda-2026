@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Banco virtual SDR · CDA</title>
+<style>
+:root{color-scheme:dark;--bg:#0a0f16;--card:#111924;--line:#223243;--dim:#a0b1c1;--text:#edf5ff;--blue:#65cde5;--gold:#f2bd69;--green:#a5e0ac;--pink:#f0a4cd;--mono:ui-monospace,monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px system-ui,sans-serif}a{color:var(--blue)}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:17px clamp(14px,4vw,48px);border-bottom:1px solid var(--line);gap:15px}
+main{max-width:1520px;margin:auto;padding:18px clamp(14px,3vw,40px) 35px}h1,h2,h3,p,figure{margin:0}h1{font-size:clamp(25px,4vw,38px);letter-spacing:-.034em}h2{font-size:18px;letter-spacing:-.015em}h3{font-size:14px;margin:12px 0 5px}.dim,figcaption,.small{color:var(--dim)}.small,figcaption{font-size:12px;line-height:1.5}.mono,output{font:600 12px var(--mono)}p{line-height:1.52}
+button,select,input{font:inherit;color:var(--text);background:#101d2b;border:1px solid #2d4158;border-radius:7px;padding:6px 8px;min-width:0}button,select,input[type=checkbox]{cursor:pointer}button[aria-pressed=true],.primary{background:#174354;border-color:var(--blue);color:white}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:2px}button:disabled{opacity:.5}
+.top,.keys,.tabs,.tools,.modes{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.top{margin-bottom:16px;justify-content:space-between}.top label,.tools label{display:flex;align-items:center;gap:7px;font-size:13px}.links{display:flex;flex-wrap:wrap;gap:13px;font-size:13px}
+.rack{display:grid;grid-template-columns:minmax(0,2.4fr) minmax(290px,1fr);gap:14px;align-items:start}.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;min-width:0}
+.title{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:9px}.tools{margin:9px 0}.tools input{width:79px}
+.instrument{background:#071119;border:1px solid #294556;border-radius:9px;padding:7px;margin:10px 0}.screen{display:block;width:100%;height:325px}.subscreen{height:215px}.instrument .small{margin:0 4px 4px}.keys{margin-bottom:8px}
+.summary{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin:12px 0}.summary div{padding:8px;border:1px solid var(--line);border-radius:7px}.summary span{display:block;color:var(--dim);font-size:11px}.summary b{font:600 14px var(--mono)}
+label.ctrl{display:grid;grid-template-columns:minmax(0,1fr) minmax(90px,43%);align-items:center;gap:7px;padding:6px 0;border-bottom:1px solid var(--line);font-size:13px}label.ctrl span small{display:block;color:var(--dim);font-size:10.5px}label.ctrl input[type=checkbox]{justify-self:end;accent-color:var(--blue)}
+.tabs{margin-bottom:10px}.tabs button{font-size:12px}.hintbox{padding:9px 10px;border-left:3px solid var(--gold);background:#1e211f;font-size:13px;margin-top:10px}.hintbox p+p{margin-top:5px}
+.read{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:14px 0}.frame{height:auto;min-height:22px;border-radius:6px;display:flex;overflow:hidden;margin:10px 0;border:1px solid var(--line)}.frame i{height:23px;display:block;border-right:1px solid var(--bg)}
+.legend{display:flex;flex-wrap:wrap;gap:7px 12px;font-size:12px;color:var(--dim)}.legend i{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:5px}
+.scroll{overflow:auto}table{width:100%;border-collapse:collapse;margin-top:8px;font-size:13px}th,td{padding:6px 7px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}td.num{font:600 12px var(--mono);white-space:nowrap;color:var(--blue)}dl{margin:8px 0 0;display:grid;grid-template-columns:auto 1fr;gap:6px 10px;font-size:13px}dt{color:var(--dim)}dd{margin:0}
+.axisLegend i{background:var(--swatch);color:var(--swatch)}.axisLegend i.dash,.sweepCard .legend i.dash{height:0;width:14px;border-top:2px dashed var(--swatch);background:none;vertical-align:middle;border-radius:0}.axisLegend i.hollow{background:transparent;border:1.5px solid var(--swatch);border-radius:50%}.sweepCard .legend i{background:var(--swatch)}
+.sweepCard{margin:14px 0}.sweepCard h2{margin-bottom:5px}
+.sweepCard .summary{grid-template-columns:repeat(3,minmax(0,1fr))}
+.sweepCard .scope{margin:8px 0}.sweepCard .ctable th,.sweepCard .ctable td{white-space:nowrap}
+.sweepCard .progress{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:12px}
+.sweepCard progress{width:min(200px,100%);accent-color:var(--blue)}
+.audioCard .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:8px 0}.audioCard audio{width:100%;margin-top:5px}.audioCard .tools{margin:8px 0}.audioCard .tools input{width:auto}.audioCard h3{margin-top:14px}
+details{padding:8px 0}summary{cursor:pointer;color:var(--blue)}footer{margin-top:18px}
+[hidden]{display:none!important}
+@media(max-width:925px){.rack{grid-template-columns:1fr}.rack aside{grid-row:1}.fields{max-height:260px;overflow:auto}}
+@media(max-width:675px){.read{grid-template-columns:1fr}.summary{grid-template-columns:repeat(2,minmax(0,1fr))}.screen{height:272px}.subscreen{height:200px}}
+</style>
+</head>
+<body>
+<header>
+  <div><h1>Analizador de espectro SDR</h1><p class="dim">Instrumento virtual y referencias del Anritsu MS2038C</p></div>
+  <nav class="links"><a href="#barrido-ensayos">Barrido de ensayos ↓</a><a href="recorrido-rober-orbitador.html">Recorrido 3D</a><a id="volverSdr" href="index.html">Emulador y banco SDR</a></nav>
+</header>
+<main>
+  <section class="top">
+    <div class="modes"><label>Enlace <select id="modo"><option value="qpsk">Retorno · QPSK</option><option value="man">Forward · Manchester</option></select></label>
+      <label>Caso <select id="preset"><option value="banco">Referencia de banco · 915 MHz</option><option value="borde">Cerca del límite de recepción</option><option value="satura">Entrada fuerte al ADC</option><option value="ppm">Dos relojes · CFO</option><option value="libre">Espacio libre · 30 m</option></select></label>
+    </div>
+    <div class="keys"><button id="paso" class="primary">Nueva captura</button><button id="correr" aria-pressed="false">Barrido continuo</button><label class="mono"><input id="txOn" type="checkbox" checked> TX activo</label></div>
+  </section>
+  <div class="rack">
+    <article class="card" id="analizador-principal">
+      <div class="title"><h2>Espectro virtual</h2><output id="sweepCount" aria-live="polite"></output></div>
+      <div class="tools" id="analizador"></div>
+      <figure class="instrument"><canvas id="espectro" class="screen" aria-label="Espectro de potencia por ancho de resolución. Usá los controles A y B para mover los marcadores."></canvas><figcaption><div id="specLeyenda" class="legend axisLegend"></div><div id="specInfo"></div></figcaption></figure>
+      <div class="tools" id="marcadores"></div>
+      <div id="lecturas" class="summary"></div>
+      <p class="small">Analizador virtual por FFT y promedio Welch. Integra la PSD por ancho de resolución. RX refiere el espectro de la captura a la entrada de la radio del modelo.</p>
+    </article>
+    <aside class="card">
+      <div class="title"><h2>Configuración</h2><button id="reset">Restablecer</button></div>
+      <nav class="tabs" id="paramTabs" aria-label="Configuración SDR"></nav>
+      <form id="campos" class="fields" onsubmit="return false"></form>
+      <div id="hallazgos" class="hintbox" aria-live="polite"></div>
+    </aside>
+  </div>
+  <article class="card" id="referencias-anritsu">
+    <div class="title"><h2>Pasadas del Anritsu · 915 MHz</h2></div>
+    <div class="tools"><button data-instrumento="qpsk">QPSK · ver la meseta</button><button data-instrumento="man">Manchester · ver la residual</button><button data-instrumento="ruido">TX apagado · observar el piso</button></div>
+    <div class="scroll">
+      <table><thead><tr><th scope="col">Referencia física</th><th scope="col">Lectura</th><th scope="col">Qué observar</th></tr></thead>
+      <tbody><tr><th scope="row">QPSK · RBW 30 kHz</th><td>Meseta de ≈1,4 MHz</td><td>Comparar con 1,3824 MHz de banda nominal. Separar A y B aproximadamente ±0,7 MHz respecto de la portadora.</td></tr>
+      <tr><th scope="row">Manchester · span 500 kHz, RBW 3 kHz</th><td>Línea residual en 915 MHz</td><td>Acercar el span para ver los datos a ambos lados. Los 86,4 kHz son la banda nominal de los datos.</td></tr>
+      <tr><th scope="row">Foto del Anritsu · span 2 MHz, RBW 300 kHz</th><td>Traza cerca de −99 dBm</td><td>Lectura aproximada de la foto, con centro en 914,970 MHz. Cambiar RBW modifica la cantidad de ruido que integra cada lectura.</td></tr>
+      <tr><th scope="row">Pluto+ · TX apagado, retorno</th><td>−40,34 dBFS real / −40,36 dBFS calibrado</td><td>Ruido de las muestras digitales con RX 60 dB. El analizador indica dBm dentro de su RBW.</td></tr></tbody></table>
+    </div>
+    <p class="small">Los botones configuran el analizador virtual. La tabla trae valores archivados del montaje. El span cambia cuánto espectro se ve; la RBW cambia la resolución y la potencia de ruido por banda.</p>
+    <div class="scroll"><table><thead><tr><th scope="col">Ajuste TX [dB]</th><th scope="col">QPSK [dB sobre el piso]</th><th scope="col">Manchester [dB sobre el piso]</th></tr></thead>
+    <tbody><tr><td>0</td><td>25</td><td>30</td></tr><tr><td>−5</td><td>21</td><td>26</td></tr><tr><td>−10</td><td>16</td><td>20</td></tr><tr><td>−15</td><td>12</td><td>17</td></tr><tr><td>−20</td><td>7</td><td>11</td></tr></tbody></table></div>
+  </article>
+  <div class="read">
+    <article class="card">
+      <div class="title"><h2>Trama y adquisición</h2><output id="estado"></output></div>
+      <div class="frame" id="trama"></div><div id="etiquetas" class="legend"></div>
+      <div class="scroll" id="medidasTrama"></div>
+      <figure class="instrument"><canvas id="deteccion" class="screen subscreen" aria-label="Métrica de detección sobre la captura"></canvas><figcaption><div id="detLeyenda" class="legend axisLegend"></div><div id="detInfo"></div></figcaption></figure>
+    </article>
+    <article class="card">
+      <div class="title"><h2>Decisión de símbolos</h2><output id="modoDet"></output></div>
+      <div id="resultados" class="summary"></div>
+      <figure class="instrument"><canvas id="constelacion" class="screen subscreen" aria-label="Muestras de decisión frente a referencia ideal"></canvas><figcaption><div id="decisionLeyenda" class="legend axisLegend"></div><div id="decisionInfo"></div></figcaption></figure>
+      <details><summary>Comparar con las lecturas archivadas del banco</summary><div class="scroll" id="bancoArchivado"></div></details>
+    </article>
+  </div>
+  <article class="card sweepCard" id="barrido-ensayos">
+    <div class="title"><div><h2>Barrido de ensayos</h2><p class="small">Variá un parámetro por vez y repetí capturas para comparar resultados.</p></div></div>
+    <div class="tools"><label>Parámetro <select id="eParametro"></select></label><label>Puntos <select id="ePuntos"><option>5</option><option>7</option><option>11</option></select></label>
+      <label>Capturas por punto <select id="eReps"><option>5</option><option selected>10</option><option>25</option><option>50</option></select></label></div>
+    <div class="tools" id="eRango"></div>
+    <div class="tools"><button class="primary" id="eCorrer">Ejecutar barrido</button><button id="eCancelar" disabled>Detener</button>
+      <div class="progress"><progress id="eProgreso" value="0" max="1" aria-label="Progreso del barrido"></progress><output id="eEstado" role="status">Sin barrido</output></div></div>
+    <p class="small scope" id="eConfig"></p>
+    <div class="tools"><label>Gráfica <select id="eMetrica"><option value="ber">BER</option><option value="rx">Demodulación, CRC y pérdidas</option><option value="evm">EVM RMS</option><option value="adc">Recorte del ADC</option><option value="tasa">Tasa útil ideal estimada</option></select></label>
+      <label>Eje X <select id="eX"><option value="parametro">Parámetro barrido</option><option value="eb" selected>Eb/N₀ previsto por ruido</option></select></label></div>
+    <figure class="instrument"><canvas id="eGrafica" class="screen" aria-label="Resultado del barrido de ensayos"></canvas><figcaption id="eLectura"></figcaption></figure>
+    <div class="scroll" id="eTabla"></div>
+    <details><summary>Qué representa cada indicador</summary><p class="small">La BER usa solo bits de bloques demodulados completos, incluso los que rechazó el CRC. En la gráfica, un triángulo con cero errores se ubica en 1/N (N = bits comparados), la resolución de la medición. La referencia AWGN supone sincronismo ideal. La tasa útil aquí es una estimación por duración de trama y fracción aceptada, con las tramas transmitidas en continuo.</p></details>
+  </article>
+  <article class="card audioCard" id="audio-tx-rx">
+    <div class="title"><div><h2>Audio transmitido vs. recibido</h2><p class="small">Escuchá la señal enviada y la recuperada, con la misma ganancia de reproducción.</p></div></div>
+    <div class="tools"><label>Ganancia de reproducción <input id="audioGan" type="range" min="1" max="8" step="0.5" value="4" aria-label="Ganancia de reproducción, de x1 a x8"> <output id="audioGanVal">x4</output></label></div>
+    <h3>Por aire (Pluto+, 915 MHz)</h3>
+    <p class="small">Los primeros 10 s del audio: el tramo recortado que se envió por el aire.</p>
+    <div class="pair"><figure><figcaption>Transmitido</figcaption><audio controls preload="none" data-audio="aireOriginal" aria-label="Audio transmitido por aire"></audio></figure>
+      <figure><figcaption>Recibido</figcaption><audio controls preload="none" data-audio="aireRecuperado" aria-label="Audio recibido por aire"></audio></figure></div>
+    <p class="small mono" id="audioMetAire">—</p>
+    <h3>Emulador (SimPluto calibrado, simulación)</h3>
+    <p class="small">Los mismos primeros 10 s del audio, procesados en modo «sim-medido» con el búfer y las ganancias del ensayo físico.</p>
+    <div class="pair"><figure><figcaption>Referencia</figcaption><audio controls preload="none" data-audio="aireOriginal" aria-label="Audio de referencia del emulador"></audio></figure>
+      <figure><figcaption>Emulador</figcaption><audio controls preload="none" data-audio="emuComparable" aria-label="Audio recibido por emulación"></audio></figure></div>
+    <p class="small mono" id="audioMetEmu">—</p>
+    <p class="small">El audio «transmitido» se reconstruye desde los bits de entrada, no desde la señal de radiofrecuencia. Tras el CRC (verificación de redundancia cíclica) hay 0 bits distintos, así que ambos suenan idénticos, y ese es el resultado buscado.</p>
+  </article>
+  <article class="card">
+    <div class="title"><h2>Presupuesto de enlace</h2><output id="origenPerdida"></output></div>
+    <div class="scroll" id="presupuesto"></div>
+    <div class="tools"><button id="medirOnOff">Medir con TX encendido y apagado</button></div>
+    <div class="scroll" id="medidaOnOff" aria-live="polite"></div>
+    <details><summary>Cómo leer las potencias y las ganancias</summary>
+      <p class="small">dBm expresa potencia con respecto a 1 mW. dB compara potencias. dBi compara la ganancia de antena con un radiador isotrópico. dBFS refiere la amplitud digital al fondo de escala. El presupuesto usa potencia activa para Eb/N₀ y potencia media de todo el período para mostrar el efecto de la guarda.</p>
+    </details>
+  </article>
+  <footer class="small">Banco virtual con receptor simplificado y parámetros de referencia del montaje. Los resultados vivos salen de las IQ que calcula esta página. Los conteos de la tabla S1 se leen del registro versionado. <a href="../src/cda/sdr/radio.py">Modelo de potencia y presupuesto del banco</a></footer>
+</main>
+<script src="sdr-datos.js"></script>
+<script src="graficos-sdr.js"></script>
+<script src="laboratorio-sdr-modelo.js"></script>
+<script src="laboratorio-sdr.js"></script>
+<script src="laboratorio-sdr-barrido.js"></script>
+<script src="laboratorio-sdr-audios.js"></script>
+<script src="laboratorio-sdr-audio.js"></script>
+</body>
+</html>

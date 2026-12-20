@@ -1,0 +1,22 @@
+{
+  "fuente": "texto",
+  "modo": "sim-medido",
+  "fecha": "20261216_190535",
+  "fc": 915000000.0,
+  "ganancia_tx_db": -10.0,
+  "ganancia_rx_db": 60.0,
+  "rx_buffer": 524288,
+  "bits_enviados": 1800,
+  "paquetes_recibidos": 1,
+  "paquetes_total": 1,
+  "completo": true,
+  "lecturas": 1,
+  "crc_fallidos": 0,
+  "segundos": 0.5509604010003386,
+  "bits_utiles_por_s": 3267.0224515806785,
+  "ebn0_evm_db": 31.475789150555975,
+  "captura": null,
+  "errores": 0,
+  "ber": 0.0,
+  "texto_igual": true
+}

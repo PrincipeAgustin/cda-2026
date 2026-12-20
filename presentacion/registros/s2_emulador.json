@@ -1,0 +1,1863 @@
+{
+  "modo": "sim-medido",
+  "frecuencia_hz": 915000000.0,
+  "muestreo_hz": 8192000,
+  "ganancia_rx_db": 60,
+  "backoff_db": 0,
+  "semillas": [
+    101,
+    202,
+    303
+  ],
+  "bits_mensaje": 40000,
+  "mensaje_semilla": 42,
+  "prueba_semilla": 7,
+  "resultados": [
+    {
+      "bloque_bits": 512,
+      "bufer_muestras": 16384,
+      "ganancia_tx_db": -40,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 15,
+      "bits_comparados": 76800,
+      "ber_observada": 0.0001953125,
+      "corridas": [
+        {
+          "paquetes_recibidos": 90,
+          "paquetes_totales": 90,
+          "lecturas": 63,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 90,
+          "paquetes_totales": 90,
+          "lecturas": 55,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 90,
+          "paquetes_totales": 90,
+          "lecturas": 58,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 58
+    },
+    {
+      "bloque_bits": 512,
+      "bufer_muestras": 16384,
+      "ganancia_tx_db": -10,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 0,
+      "bits_comparados": 76800,
+      "ber_observada": 0.0,
+      "corridas": [
+        {
+          "paquetes_recibidos": 90,
+          "paquetes_totales": 90,
+          "lecturas": 45,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 90,
+          "paquetes_totales": 90,
+          "lecturas": 53,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 90,
+          "paquetes_totales": 90,
+          "lecturas": 58,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 53
+    },
+    {
+      "bloque_bits": 512,
+      "bufer_muestras": 32768,
+      "ganancia_tx_db": -40,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 13,
+      "bits_comparados": 76800,
+      "ber_observada": 0.00016927083333333334,
+      "corridas": [
+        {
+          "paquetes_recibidos": 90,
+          "paquetes_totales": 90,
+          "lecturas": 18,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 90,
+          "paquetes_totales": 90,
+          "lecturas": 19,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 90,
+          "paquetes_totales": 90,
+          "lecturas": 19,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 19
+    },
+    {
+      "bloque_bits": 512,
+      "bufer_muestras": 32768,
+      "ganancia_tx_db": -10,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 0,
+      "bits_comparados": 76800,
+      "ber_observada": 0.0,
+      "corridas": [
+        {
+          "paquetes_recibidos": 90,
+          "paquetes_totales": 90,
+          "lecturas": 12,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 90,
+          "paquetes_totales": 90,
+          "lecturas": 12,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 90,
+          "paquetes_totales": 90,
+          "lecturas": 12,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 12
+    },
+    {
+      "bloque_bits": 512,
+      "bufer_muestras": 65536,
+      "ganancia_tx_db": -40,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 14,
+      "bits_comparados": 76800,
+      "ber_observada": 0.00018229166666666667,
+      "corridas": [
+        {
+          "paquetes_recibidos": 90,
+          "paquetes_totales": 90,
+          "lecturas": 12,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 90,
+          "paquetes_totales": 90,
+          "lecturas": 12,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 90,
+          "paquetes_totales": 90,
+          "lecturas": 12,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 12
+    },
+    {
+      "bloque_bits": 512,
+      "bufer_muestras": 65536,
+      "ganancia_tx_db": -10,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 0,
+      "bits_comparados": 76800,
+      "ber_observada": 0.0,
+      "corridas": [
+        {
+          "paquetes_recibidos": 90,
+          "paquetes_totales": 90,
+          "lecturas": 12,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 90,
+          "paquetes_totales": 90,
+          "lecturas": 12,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 90,
+          "paquetes_totales": 90,
+          "lecturas": 12,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 12
+    },
+    {
+      "bloque_bits": 768,
+      "bufer_muestras": 16384,
+      "ganancia_tx_db": -40,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 10,
+      "bits_comparados": 115200,
+      "ber_observada": 8.680555555555556e-05,
+      "corridas": [
+        {
+          "paquetes_recibidos": 57,
+          "paquetes_totales": 57,
+          "lecturas": 60,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 57,
+          "paquetes_totales": 57,
+          "lecturas": 55,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 57,
+          "paquetes_totales": 57,
+          "lecturas": 59,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 59
+    },
+    {
+      "bloque_bits": 768,
+      "bufer_muestras": 16384,
+      "ganancia_tx_db": -10,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 0,
+      "bits_comparados": 115200,
+      "ber_observada": 0.0,
+      "corridas": [
+        {
+          "paquetes_recibidos": 57,
+          "paquetes_totales": 57,
+          "lecturas": 50,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 57,
+          "paquetes_totales": 57,
+          "lecturas": 45,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 57,
+          "paquetes_totales": 57,
+          "lecturas": 55,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 50
+    },
+    {
+      "bloque_bits": 768,
+      "bufer_muestras": 32768,
+      "ganancia_tx_db": -40,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 11,
+      "bits_comparados": 115200,
+      "ber_observada": 9.548611111111112e-05,
+      "corridas": [
+        {
+          "paquetes_recibidos": 57,
+          "paquetes_totales": 57,
+          "lecturas": 16,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 57,
+          "paquetes_totales": 57,
+          "lecturas": 19,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 57,
+          "paquetes_totales": 57,
+          "lecturas": 22,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 19
+    },
+    {
+      "bloque_bits": 768,
+      "bufer_muestras": 32768,
+      "ganancia_tx_db": -10,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 0,
+      "bits_comparados": 115200,
+      "ber_observada": 0.0,
+      "corridas": [
+        {
+          "paquetes_recibidos": 57,
+          "paquetes_totales": 57,
+          "lecturas": 16,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 57,
+          "paquetes_totales": 57,
+          "lecturas": 16,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 57,
+          "paquetes_totales": 57,
+          "lecturas": 17,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 16
+    },
+    {
+      "bloque_bits": 768,
+      "bufer_muestras": 65536,
+      "ganancia_tx_db": -40,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 14,
+      "bits_comparados": 115200,
+      "ber_observada": 0.00012152777777777777,
+      "corridas": [
+        {
+          "paquetes_recibidos": 57,
+          "paquetes_totales": 57,
+          "lecturas": 10,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 57,
+          "paquetes_totales": 57,
+          "lecturas": 9,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 57,
+          "paquetes_totales": 57,
+          "lecturas": 11,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 10
+    },
+    {
+      "bloque_bits": 768,
+      "bufer_muestras": 65536,
+      "ganancia_tx_db": -10,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 0,
+      "bits_comparados": 115200,
+      "ber_observada": 0.0,
+      "corridas": [
+        {
+          "paquetes_recibidos": 57,
+          "paquetes_totales": 57,
+          "lecturas": 8,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 57,
+          "paquetes_totales": 57,
+          "lecturas": 8,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 57,
+          "paquetes_totales": 57,
+          "lecturas": 8,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 8
+    },
+    {
+      "bloque_bits": 1024,
+      "bufer_muestras": 16384,
+      "ganancia_tx_db": -40,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 14,
+      "bits_comparados": 153600,
+      "ber_observada": 9.114583333333334e-05,
+      "corridas": [
+        {
+          "paquetes_recibidos": 42,
+          "paquetes_totales": 42,
+          "lecturas": 43,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 42,
+          "paquetes_totales": 42,
+          "lecturas": 63,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 42,
+          "paquetes_totales": 42,
+          "lecturas": 38,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 43
+    },
+    {
+      "bloque_bits": 1024,
+      "bufer_muestras": 16384,
+      "ganancia_tx_db": -10,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 0,
+      "bits_comparados": 153600,
+      "ber_observada": 0.0,
+      "corridas": [
+        {
+          "paquetes_recibidos": 42,
+          "paquetes_totales": 42,
+          "lecturas": 43,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 42,
+          "paquetes_totales": 42,
+          "lecturas": 63,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 42,
+          "paquetes_totales": 42,
+          "lecturas": 38,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 43
+    },
+    {
+      "bloque_bits": 1024,
+      "bufer_muestras": 32768,
+      "ganancia_tx_db": -75,
+      "lecturas_ensayo": 150,
+      "detectadas": 1,
+      "errores_bit": 509,
+      "bits_comparados": 1024,
+      "ber_observada": 0.4970703125,
+      "corridas": [],
+      "completas": 0,
+      "lecturas_mediana": null
+    },
+    {
+      "bloque_bits": 1024,
+      "bufer_muestras": 32768,
+      "ganancia_tx_db": -70,
+      "lecturas_ensayo": 150,
+      "detectadas": 1,
+      "errores_bit": 485,
+      "bits_comparados": 1024,
+      "ber_observada": 0.4736328125,
+      "corridas": [],
+      "completas": 0,
+      "lecturas_mediana": null
+    },
+    {
+      "bloque_bits": 1024,
+      "bufer_muestras": 32768,
+      "ganancia_tx_db": -65,
+      "lecturas_ensayo": 150,
+      "detectadas": 1,
+      "errores_bit": 523,
+      "bits_comparados": 1024,
+      "ber_observada": 0.5107421875,
+      "corridas": [],
+      "completas": 0,
+      "lecturas_mediana": null
+    },
+    {
+      "bloque_bits": 1024,
+      "bufer_muestras": 32768,
+      "ganancia_tx_db": -60,
+      "lecturas_ensayo": 150,
+      "detectadas": 1,
+      "errores_bit": 518,
+      "bits_comparados": 1024,
+      "ber_observada": 0.505859375,
+      "corridas": [],
+      "completas": 0,
+      "lecturas_mediana": null
+    },
+    {
+      "bloque_bits": 1024,
+      "bufer_muestras": 32768,
+      "ganancia_tx_db": -55,
+      "lecturas_ensayo": 150,
+      "detectadas": 1,
+      "errores_bit": 520,
+      "bits_comparados": 1024,
+      "ber_observada": 0.5078125,
+      "corridas": [],
+      "completas": 0,
+      "lecturas_mediana": null
+    },
+    {
+      "bloque_bits": 1024,
+      "bufer_muestras": 32768,
+      "ganancia_tx_db": -50,
+      "lecturas_ensayo": 150,
+      "detectadas": 35,
+      "errores_bit": 8655,
+      "bits_comparados": 35840,
+      "ber_observada": 0.24148995535714285,
+      "corridas": [],
+      "completas": 0,
+      "lecturas_mediana": null
+    },
+    {
+      "bloque_bits": 1024,
+      "bufer_muestras": 32768,
+      "ganancia_tx_db": -45,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 2550,
+      "bits_comparados": 153600,
+      "ber_observada": 0.0166015625,
+      "corridas": [
+        {
+          "paquetes_recibidos": 0,
+          "paquetes_totales": 42,
+          "lecturas": 600,
+          "recuperacion_exacta": false
+        },
+        {
+          "paquetes_recibidos": 0,
+          "paquetes_totales": 42,
+          "lecturas": 600,
+          "recuperacion_exacta": false
+        },
+        {
+          "paquetes_recibidos": 0,
+          "paquetes_totales": 42,
+          "lecturas": 600,
+          "recuperacion_exacta": false
+        }
+      ],
+      "completas": 0,
+      "lecturas_mediana": null
+    },
+    {
+      "bloque_bits": 1024,
+      "bufer_muestras": 32768,
+      "ganancia_tx_db": -40,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 17,
+      "bits_comparados": 153600,
+      "ber_observada": 0.00011067708333333333,
+      "corridas": [
+        {
+          "paquetes_recibidos": 42,
+          "paquetes_totales": 42,
+          "lecturas": 18,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 42,
+          "paquetes_totales": 42,
+          "lecturas": 16,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 42,
+          "paquetes_totales": 42,
+          "lecturas": 17,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 17
+    },
+    {
+      "bloque_bits": 1024,
+      "bufer_muestras": 32768,
+      "ganancia_tx_db": -39,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 1,
+      "bits_comparados": 153600,
+      "ber_observada": 6.510416666666667e-06,
+      "corridas": [
+        {
+          "paquetes_recibidos": 42,
+          "paquetes_totales": 42,
+          "lecturas": 16,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 42,
+          "paquetes_totales": 42,
+          "lecturas": 16,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 42,
+          "paquetes_totales": 42,
+          "lecturas": 16,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 16
+    },
+    {
+      "bloque_bits": 1024,
+      "bufer_muestras": 32768,
+      "ganancia_tx_db": -38,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 0,
+      "bits_comparados": 153600,
+      "ber_observada": 0.0,
+      "corridas": [
+        {
+          "paquetes_recibidos": 42,
+          "paquetes_totales": 42,
+          "lecturas": 16,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 42,
+          "paquetes_totales": 42,
+          "lecturas": 16,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 42,
+          "paquetes_totales": 42,
+          "lecturas": 16,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 16
+    },
+    {
+      "bloque_bits": 1024,
+      "bufer_muestras": 32768,
+      "ganancia_tx_db": -37,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 0,
+      "bits_comparados": 153600,
+      "ber_observada": 0.0,
+      "corridas": [
+        {
+          "paquetes_recibidos": 42,
+          "paquetes_totales": 42,
+          "lecturas": 16,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 42,
+          "paquetes_totales": 42,
+          "lecturas": 16,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 42,
+          "paquetes_totales": 42,
+          "lecturas": 16,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 16
+    },
+    {
+      "bloque_bits": 1024,
+      "bufer_muestras": 32768,
+      "ganancia_tx_db": -36,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 0,
+      "bits_comparados": 153600,
+      "ber_observada": 0.0,
+      "corridas": [
+        {
+          "paquetes_recibidos": 42,
+          "paquetes_totales": 42,
+          "lecturas": 16,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 42,
+          "paquetes_totales": 42,
+          "lecturas": 16,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 42,
+          "paquetes_totales": 42,
+          "lecturas": 16,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 16
+    },
+    {
+      "bloque_bits": 1024,
+      "bufer_muestras": 32768,
+      "ganancia_tx_db": -35,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 0,
+      "bits_comparados": 153600,
+      "ber_observada": 0.0,
+      "corridas": [
+        {
+          "paquetes_recibidos": 42,
+          "paquetes_totales": 42,
+          "lecturas": 16,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 42,
+          "paquetes_totales": 42,
+          "lecturas": 16,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 42,
+          "paquetes_totales": 42,
+          "lecturas": 16,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 16
+    },
+    {
+      "bloque_bits": 1024,
+      "bufer_muestras": 32768,
+      "ganancia_tx_db": -30,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 0,
+      "bits_comparados": 153600,
+      "ber_observada": 0.0,
+      "corridas": [
+        {
+          "paquetes_recibidos": 42,
+          "paquetes_totales": 42,
+          "lecturas": 16,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 42,
+          "paquetes_totales": 42,
+          "lecturas": 16,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 42,
+          "paquetes_totales": 42,
+          "lecturas": 16,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 16
+    },
+    {
+      "bloque_bits": 1024,
+      "bufer_muestras": 32768,
+      "ganancia_tx_db": -25,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 0,
+      "bits_comparados": 153600,
+      "ber_observada": 0.0,
+      "corridas": [
+        {
+          "paquetes_recibidos": 42,
+          "paquetes_totales": 42,
+          "lecturas": 16,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 42,
+          "paquetes_totales": 42,
+          "lecturas": 16,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 42,
+          "paquetes_totales": 42,
+          "lecturas": 16,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 16
+    },
+    {
+      "bloque_bits": 1024,
+      "bufer_muestras": 32768,
+      "ganancia_tx_db": -20,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 0,
+      "bits_comparados": 153600,
+      "ber_observada": 0.0,
+      "corridas": [
+        {
+          "paquetes_recibidos": 42,
+          "paquetes_totales": 42,
+          "lecturas": 16,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 42,
+          "paquetes_totales": 42,
+          "lecturas": 16,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 42,
+          "paquetes_totales": 42,
+          "lecturas": 16,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 16
+    },
+    {
+      "bloque_bits": 1024,
+      "bufer_muestras": 32768,
+      "ganancia_tx_db": -10,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 0,
+      "bits_comparados": 153600,
+      "ber_observada": 0.0,
+      "corridas": [
+        {
+          "paquetes_recibidos": 42,
+          "paquetes_totales": 42,
+          "lecturas": 16,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 42,
+          "paquetes_totales": 42,
+          "lecturas": 16,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 42,
+          "paquetes_totales": 42,
+          "lecturas": 16,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 16
+    },
+    {
+      "bloque_bits": 1024,
+      "bufer_muestras": 65536,
+      "ganancia_tx_db": -40,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 14,
+      "bits_comparados": 153600,
+      "ber_observada": 9.114583333333334e-05,
+      "corridas": [
+        {
+          "paquetes_recibidos": 42,
+          "paquetes_totales": 42,
+          "lecturas": 10,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 42,
+          "paquetes_totales": 42,
+          "lecturas": 8,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 42,
+          "paquetes_totales": 42,
+          "lecturas": 9,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 9
+    },
+    {
+      "bloque_bits": 1024,
+      "bufer_muestras": 65536,
+      "ganancia_tx_db": -10,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 0,
+      "bits_comparados": 153600,
+      "ber_observada": 0.0,
+      "corridas": [
+        {
+          "paquetes_recibidos": 42,
+          "paquetes_totales": 42,
+          "lecturas": 6,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 42,
+          "paquetes_totales": 42,
+          "lecturas": 6,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 42,
+          "paquetes_totales": 42,
+          "lecturas": 6,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 6
+    },
+    {
+      "bloque_bits": 1280,
+      "bufer_muestras": 16384,
+      "ganancia_tx_db": -40,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 16,
+      "bits_comparados": 192000,
+      "ber_observada": 8.333333333333333e-05,
+      "corridas": [
+        {
+          "paquetes_recibidos": 33,
+          "paquetes_totales": 33,
+          "lecturas": 61,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 33,
+          "paquetes_totales": 33,
+          "lecturas": 58,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 33,
+          "paquetes_totales": 33,
+          "lecturas": 50,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 58
+    },
+    {
+      "bloque_bits": 1280,
+      "bufer_muestras": 16384,
+      "ganancia_tx_db": -10,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 0,
+      "bits_comparados": 192000,
+      "ber_observada": 0.0,
+      "corridas": [
+        {
+          "paquetes_recibidos": 33,
+          "paquetes_totales": 33,
+          "lecturas": 61,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 33,
+          "paquetes_totales": 33,
+          "lecturas": 58,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 33,
+          "paquetes_totales": 33,
+          "lecturas": 46,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 58
+    },
+    {
+      "bloque_bits": 1280,
+      "bufer_muestras": 32768,
+      "ganancia_tx_db": -75,
+      "lecturas_ensayo": 150,
+      "detectadas": 0,
+      "errores_bit": 0,
+      "bits_comparados": 0,
+      "ber_observada": null,
+      "corridas": [],
+      "completas": 0,
+      "lecturas_mediana": null
+    },
+    {
+      "bloque_bits": 1280,
+      "bufer_muestras": 32768,
+      "ganancia_tx_db": -70,
+      "lecturas_ensayo": 150,
+      "detectadas": 0,
+      "errores_bit": 0,
+      "bits_comparados": 0,
+      "ber_observada": null,
+      "corridas": [],
+      "completas": 0,
+      "lecturas_mediana": null
+    },
+    {
+      "bloque_bits": 1280,
+      "bufer_muestras": 32768,
+      "ganancia_tx_db": -65,
+      "lecturas_ensayo": 150,
+      "detectadas": 0,
+      "errores_bit": 0,
+      "bits_comparados": 0,
+      "ber_observada": null,
+      "corridas": [],
+      "completas": 0,
+      "lecturas_mediana": null
+    },
+    {
+      "bloque_bits": 1280,
+      "bufer_muestras": 32768,
+      "ganancia_tx_db": -60,
+      "lecturas_ensayo": 150,
+      "detectadas": 0,
+      "errores_bit": 0,
+      "bits_comparados": 0,
+      "ber_observada": null,
+      "corridas": [],
+      "completas": 0,
+      "lecturas_mediana": null
+    },
+    {
+      "bloque_bits": 1280,
+      "bufer_muestras": 32768,
+      "ganancia_tx_db": -55,
+      "lecturas_ensayo": 150,
+      "detectadas": 0,
+      "errores_bit": 0,
+      "bits_comparados": 0,
+      "ber_observada": null,
+      "corridas": [],
+      "completas": 0,
+      "lecturas_mediana": null
+    },
+    {
+      "bloque_bits": 1280,
+      "bufer_muestras": 32768,
+      "ganancia_tx_db": -50,
+      "lecturas_ensayo": 150,
+      "detectadas": 34,
+      "errores_bit": 9209,
+      "bits_comparados": 43520,
+      "ber_observada": 0.21160386029411765,
+      "corridas": [],
+      "completas": 0,
+      "lecturas_mediana": null
+    },
+    {
+      "bloque_bits": 1280,
+      "bufer_muestras": 32768,
+      "ganancia_tx_db": -45,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 3073,
+      "bits_comparados": 192000,
+      "ber_observada": 0.016005208333333333,
+      "corridas": [
+        {
+          "paquetes_recibidos": 0,
+          "paquetes_totales": 33,
+          "lecturas": 500,
+          "recuperacion_exacta": false
+        },
+        {
+          "paquetes_recibidos": 0,
+          "paquetes_totales": 33,
+          "lecturas": 500,
+          "recuperacion_exacta": false
+        },
+        {
+          "paquetes_recibidos": 0,
+          "paquetes_totales": 33,
+          "lecturas": 500,
+          "recuperacion_exacta": false
+        }
+      ],
+      "completas": 0,
+      "lecturas_mediana": null
+    },
+    {
+      "bloque_bits": 1280,
+      "bufer_muestras": 32768,
+      "ganancia_tx_db": -40,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 15,
+      "bits_comparados": 192000,
+      "ber_observada": 7.8125e-05,
+      "corridas": [
+        {
+          "paquetes_recibidos": 33,
+          "paquetes_totales": 33,
+          "lecturas": 24,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 33,
+          "paquetes_totales": 33,
+          "lecturas": 18,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 33,
+          "paquetes_totales": 33,
+          "lecturas": 14,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 18
+    },
+    {
+      "bloque_bits": 1280,
+      "bufer_muestras": 32768,
+      "ganancia_tx_db": -39,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 4,
+      "bits_comparados": 192000,
+      "ber_observada": 2.0833333333333333e-05,
+      "corridas": [
+        {
+          "paquetes_recibidos": 33,
+          "paquetes_totales": 33,
+          "lecturas": 24,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 33,
+          "paquetes_totales": 33,
+          "lecturas": 12,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 33,
+          "paquetes_totales": 33,
+          "lecturas": 13,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 13
+    },
+    {
+      "bloque_bits": 1280,
+      "bufer_muestras": 32768,
+      "ganancia_tx_db": -38,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 0,
+      "bits_comparados": 192000,
+      "ber_observada": 0.0,
+      "corridas": [
+        {
+          "paquetes_recibidos": 33,
+          "paquetes_totales": 33,
+          "lecturas": 24,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 33,
+          "paquetes_totales": 33,
+          "lecturas": 12,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 33,
+          "paquetes_totales": 33,
+          "lecturas": 13,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 13
+    },
+    {
+      "bloque_bits": 1280,
+      "bufer_muestras": 32768,
+      "ganancia_tx_db": -37,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 0,
+      "bits_comparados": 192000,
+      "ber_observada": 0.0,
+      "corridas": [
+        {
+          "paquetes_recibidos": 33,
+          "paquetes_totales": 33,
+          "lecturas": 24,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 33,
+          "paquetes_totales": 33,
+          "lecturas": 12,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 33,
+          "paquetes_totales": 33,
+          "lecturas": 13,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 13
+    },
+    {
+      "bloque_bits": 1280,
+      "bufer_muestras": 32768,
+      "ganancia_tx_db": -36,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 0,
+      "bits_comparados": 192000,
+      "ber_observada": 0.0,
+      "corridas": [
+        {
+          "paquetes_recibidos": 33,
+          "paquetes_totales": 33,
+          "lecturas": 24,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 33,
+          "paquetes_totales": 33,
+          "lecturas": 12,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 33,
+          "paquetes_totales": 33,
+          "lecturas": 13,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 13
+    },
+    {
+      "bloque_bits": 1280,
+      "bufer_muestras": 32768,
+      "ganancia_tx_db": -35,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 0,
+      "bits_comparados": 192000,
+      "ber_observada": 0.0,
+      "corridas": [
+        {
+          "paquetes_recibidos": 33,
+          "paquetes_totales": 33,
+          "lecturas": 24,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 33,
+          "paquetes_totales": 33,
+          "lecturas": 12,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 33,
+          "paquetes_totales": 33,
+          "lecturas": 13,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 13
+    },
+    {
+      "bloque_bits": 1280,
+      "bufer_muestras": 32768,
+      "ganancia_tx_db": -30,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 0,
+      "bits_comparados": 192000,
+      "ber_observada": 0.0,
+      "corridas": [
+        {
+          "paquetes_recibidos": 33,
+          "paquetes_totales": 33,
+          "lecturas": 24,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 33,
+          "paquetes_totales": 33,
+          "lecturas": 12,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 33,
+          "paquetes_totales": 33,
+          "lecturas": 13,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 13
+    },
+    {
+      "bloque_bits": 1280,
+      "bufer_muestras": 32768,
+      "ganancia_tx_db": -25,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 0,
+      "bits_comparados": 192000,
+      "ber_observada": 0.0,
+      "corridas": [
+        {
+          "paquetes_recibidos": 33,
+          "paquetes_totales": 33,
+          "lecturas": 24,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 33,
+          "paquetes_totales": 33,
+          "lecturas": 12,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 33,
+          "paquetes_totales": 33,
+          "lecturas": 13,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 13
+    },
+    {
+      "bloque_bits": 1280,
+      "bufer_muestras": 32768,
+      "ganancia_tx_db": -20,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 0,
+      "bits_comparados": 192000,
+      "ber_observada": 0.0,
+      "corridas": [
+        {
+          "paquetes_recibidos": 33,
+          "paquetes_totales": 33,
+          "lecturas": 24,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 33,
+          "paquetes_totales": 33,
+          "lecturas": 12,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 33,
+          "paquetes_totales": 33,
+          "lecturas": 13,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 13
+    },
+    {
+      "bloque_bits": 1280,
+      "bufer_muestras": 32768,
+      "ganancia_tx_db": -10,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 0,
+      "bits_comparados": 192000,
+      "ber_observada": 0.0,
+      "corridas": [
+        {
+          "paquetes_recibidos": 33,
+          "paquetes_totales": 33,
+          "lecturas": 24,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 33,
+          "paquetes_totales": 33,
+          "lecturas": 12,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 33,
+          "paquetes_totales": 33,
+          "lecturas": 13,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 13
+    },
+    {
+      "bloque_bits": 1280,
+      "bufer_muestras": 65536,
+      "ganancia_tx_db": -40,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 18,
+      "bits_comparados": 192000,
+      "ber_observada": 9.375e-05,
+      "corridas": [
+        {
+          "paquetes_recibidos": 33,
+          "paquetes_totales": 33,
+          "lecturas": 7,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 33,
+          "paquetes_totales": 33,
+          "lecturas": 10,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 33,
+          "paquetes_totales": 33,
+          "lecturas": 9,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 9
+    },
+    {
+      "bloque_bits": 1280,
+      "bufer_muestras": 65536,
+      "ganancia_tx_db": -10,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 0,
+      "bits_comparados": 192000,
+      "ber_observada": 0.0,
+      "corridas": [
+        {
+          "paquetes_recibidos": 33,
+          "paquetes_totales": 33,
+          "lecturas": 5,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 33,
+          "paquetes_totales": 33,
+          "lecturas": 5,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 33,
+          "paquetes_totales": 33,
+          "lecturas": 5,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 5
+    },
+    {
+      "bloque_bits": 1536,
+      "bufer_muestras": 16384,
+      "ganancia_tx_db": -40,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 19,
+      "bits_comparados": 230400,
+      "ber_observada": 8.246527777777778e-05,
+      "corridas": [
+        {
+          "paquetes_recibidos": 28,
+          "paquetes_totales": 28,
+          "lecturas": 61,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 28,
+          "paquetes_totales": 28,
+          "lecturas": 68,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 28,
+          "paquetes_totales": 28,
+          "lecturas": 81,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 68
+    },
+    {
+      "bloque_bits": 1536,
+      "bufer_muestras": 16384,
+      "ganancia_tx_db": -10,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 0,
+      "bits_comparados": 230400,
+      "ber_observada": 0.0,
+      "corridas": [
+        {
+          "paquetes_recibidos": 28,
+          "paquetes_totales": 28,
+          "lecturas": 57,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 28,
+          "paquetes_totales": 28,
+          "lecturas": 68,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 28,
+          "paquetes_totales": 28,
+          "lecturas": 74,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 68
+    },
+    {
+      "bloque_bits": 1536,
+      "bufer_muestras": 32768,
+      "ganancia_tx_db": -40,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 24,
+      "bits_comparados": 230400,
+      "ber_observada": 0.00010416666666666667,
+      "corridas": [
+        {
+          "paquetes_recibidos": 28,
+          "paquetes_totales": 28,
+          "lecturas": 19,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 28,
+          "paquetes_totales": 28,
+          "lecturas": 26,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 28,
+          "paquetes_totales": 28,
+          "lecturas": 19,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 19
+    },
+    {
+      "bloque_bits": 1536,
+      "bufer_muestras": 32768,
+      "ganancia_tx_db": -10,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 0,
+      "bits_comparados": 230400,
+      "ber_observada": 0.0,
+      "corridas": [
+        {
+          "paquetes_recibidos": 28,
+          "paquetes_totales": 28,
+          "lecturas": 17,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 28,
+          "paquetes_totales": 28,
+          "lecturas": 20,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 28,
+          "paquetes_totales": 28,
+          "lecturas": 19,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 19
+    },
+    {
+      "bloque_bits": 1536,
+      "bufer_muestras": 65536,
+      "ganancia_tx_db": -40,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 23,
+      "bits_comparados": 230400,
+      "ber_observada": 9.98263888888889e-05,
+      "corridas": [
+        {
+          "paquetes_recibidos": 28,
+          "paquetes_totales": 28,
+          "lecturas": 6,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 28,
+          "paquetes_totales": 28,
+          "lecturas": 7,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 28,
+          "paquetes_totales": 28,
+          "lecturas": 10,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 7
+    },
+    {
+      "bloque_bits": 1536,
+      "bufer_muestras": 65536,
+      "ganancia_tx_db": -10,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 0,
+      "bits_comparados": 230400,
+      "ber_observada": 0.0,
+      "corridas": [
+        {
+          "paquetes_recibidos": 28,
+          "paquetes_totales": 28,
+          "lecturas": 5,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 28,
+          "paquetes_totales": 28,
+          "lecturas": 4,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 28,
+          "paquetes_totales": 28,
+          "lecturas": 4,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 4
+    },
+    {
+      "bloque_bits": 2048,
+      "bufer_muestras": 16384,
+      "ganancia_tx_db": -40,
+      "lecturas_ensayo": 150,
+      "detectadas": 113,
+      "errores_bit": 24,
+      "bits_comparados": 231424,
+      "ber_observada": 0.00010370575221238938,
+      "corridas": [],
+      "completas": 0,
+      "lecturas_mediana": null
+    },
+    {
+      "bloque_bits": 2048,
+      "bufer_muestras": 16384,
+      "ganancia_tx_db": -10,
+      "lecturas_ensayo": 150,
+      "detectadas": 113,
+      "errores_bit": 0,
+      "bits_comparados": 231424,
+      "ber_observada": 0.0,
+      "corridas": [],
+      "completas": 0,
+      "lecturas_mediana": null
+    },
+    {
+      "bloque_bits": 2048,
+      "bufer_muestras": 32768,
+      "ganancia_tx_db": -40,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 31,
+      "bits_comparados": 307200,
+      "ber_observada": 0.00010091145833333333,
+      "corridas": [
+        {
+          "paquetes_recibidos": 21,
+          "paquetes_totales": 21,
+          "lecturas": 27,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 21,
+          "paquetes_totales": 21,
+          "lecturas": 33,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 21,
+          "paquetes_totales": 21,
+          "lecturas": 24,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 27
+    },
+    {
+      "bloque_bits": 2048,
+      "bufer_muestras": 32768,
+      "ganancia_tx_db": -10,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 0,
+      "bits_comparados": 307200,
+      "ber_observada": 0.0,
+      "corridas": [
+        {
+          "paquetes_recibidos": 21,
+          "paquetes_totales": 21,
+          "lecturas": 16,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 21,
+          "paquetes_totales": 21,
+          "lecturas": 30,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 21,
+          "paquetes_totales": 21,
+          "lecturas": 22,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 22
+    },
+    {
+      "bloque_bits": 2048,
+      "bufer_muestras": 65536,
+      "ganancia_tx_db": -40,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 25,
+      "bits_comparados": 307200,
+      "ber_observada": 8.138020833333333e-05,
+      "corridas": [
+        {
+          "paquetes_recibidos": 21,
+          "paquetes_totales": 21,
+          "lecturas": 13,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 21,
+          "paquetes_totales": 21,
+          "lecturas": 8,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 21,
+          "paquetes_totales": 21,
+          "lecturas": 9,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 9
+    },
+    {
+      "bloque_bits": 2048,
+      "bufer_muestras": 65536,
+      "ganancia_tx_db": -10,
+      "lecturas_ensayo": 150,
+      "detectadas": 150,
+      "errores_bit": 0,
+      "bits_comparados": 307200,
+      "ber_observada": 0.0,
+      "corridas": [
+        {
+          "paquetes_recibidos": 21,
+          "paquetes_totales": 21,
+          "lecturas": 5,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 21,
+          "paquetes_totales": 21,
+          "lecturas": 7,
+          "recuperacion_exacta": true
+        },
+        {
+          "paquetes_recibidos": 21,
+          "paquetes_totales": 21,
+          "lecturas": 8,
+          "recuperacion_exacta": true
+        }
+      ],
+      "completas": 3,
+      "lecturas_mediana": 7
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "fuente": "audio",
+  "modo": "sim-medido",
+  "fecha": "20261216_184629",
+  "fc": 915000000.0,
+  "ganancia_tx_db": -10.0,
+  "ganancia_rx_db": 60.0,
+  "rx_buffer": 32768,
+  "bits_enviados": 2560000,
+  "paquetes_recibidos": 2667,
+  "paquetes_total": 2667,
+  "completo": true,
+  "lecturas": 1057,
+  "crc_fallidos": 7,
+  "segundos": 27.82808817899786,
+  "bits_utiles_por_s": 91993.38393400873,
+  "ebn0_evm_db": 18.66255758151739,
+  "captura": null,
+  "errores": 0,
+  "ber": 0.0,
+  "snr_audio_db": Infinity
+}
