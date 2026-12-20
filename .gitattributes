@@ -1,0 +1,6 @@
+# Los textos de entrada se transmiten byte a byte: sus finales de línea son parte del dato.
+datos/*.txt text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.ipynb text eol=lf
+*.wav binary
