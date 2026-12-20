@@ -14,6 +14,10 @@ dependencies = [
     "scipy>=1.14",
 ]
 
+[project.scripts]
+cda-validar = "cda.sdr.validar:main"
+cda-aire = "cda.sdr.aire:main"
+
 [project.optional-dependencies]
 # Modo hardware: pyadi-iio y el binding de libiio 0.2x. La biblioteca C libiio 0.26 viene en
 # el contenedor de docker/ (ver docs/sdr/hardware.md).
