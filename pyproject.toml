@@ -10,6 +10,7 @@ requires-python = ">=3.11"
 dependencies = [
     "matplotlib>=3.9",
     "numpy>=2.0",
+    "pluto-emu",
     "scipy>=1.14",
 ]
 
@@ -31,5 +32,11 @@ dev = [
 requires = ["uv_build>=0.8,<0.14"]
 build-backend = "uv_build"
 
+[tool.uv.workspace]
+members = ["packages/pluto-emu"]
+
+[tool.uv.sources]
+pluto-emu = { workspace = true }
+
 [tool.pytest.ini_options]
-testpaths = ["tests"]
+testpaths = ["tests", "packages/pluto-emu/tests"]

@@ -1,0 +1,21 @@
+[project]
+name = "pluto-emu"
+version = "0.1.0"
+description = "Emulador del subconjunto de adi.Pluto que usa una cadena DSP, en unidades físicas"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Agustín Principe" }, { name = "Luciano Somaré Giordanino" }]
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.24"]
+keywords = ["sdr", "plutosdr", "adalm-pluto", "ad9363", "emulador"]
+
+[build-system]
+requires = ["uv_build>=0.8,<0.14"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "plutoemu"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
