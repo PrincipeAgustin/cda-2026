@@ -1,0 +1,13 @@
+Documentación, notebooks y presentación de este repositorio
+Copyright (c) 2026 Agustín Principe y Luciano Somaré Giordanino
+
+Bajo licencia Creative Commons Atribución 4.0 Internacional (CC BY 4.0).
+Se puede copiar, redistribuir y adaptar con cualquier fin, dando crédito a los autores,
+enlazando la licencia e indicando si se hicieron cambios.
+
+Texto completo: https://creativecommons.org/licenses/by/4.0/legalcode.es
+
+Alcance: docs/, notebooks/, presentacion/ (textos, figuras y guiones) y los README.
+El código fuente (src/, packages/, tests/, docker/ y los scripts de presentacion/)
+está bajo la licencia MIT del archivo LICENSE.
+El audio de datos/ es de NASA/JPL-Caltech y no está cubierto por ninguna de las dos licencias.

@@ -1,0 +1,41 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --locked
+      - run: uv run pytest -q
+
+  pluto-emu:
+    # El emulador se instala solo, sin el resto del repositorio.
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - working-directory: packages/pluto-emu
+        run: uv run --isolated --no-project --python ${{ matrix.python }} --with pytest --with-editable . pytest -q -p no:cacheprovider
+
+  notebooks:
+    # Vuelve a ejecutar los notebooks: tarda varios minutos, por eso solo en main o a pedido.
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --locked
+      - run: |
+          for nb in notebooks/*.ipynb; do
+            uv run jupyter nbconvert --to notebook --execute --output-dir /tmp/nb "$nb"
+          done
