@@ -1,6 +1,7 @@
 # El enlace sobre un PlutoSDR
 
-> Código: [`cda.sdr`](../src/cda/sdr) · Emulador: [`plutoemu`](../packages/pluto-emu) · Pruebas: `tests/test_sdr_*.py` ·
+> Código: [`cda.sdr`](../src/cda/sdr) · Estudio completo: [`notebooks/04_sdr.ipynb`](../notebooks/04_sdr.ipynb) ·
+> Emulador: [`plutoemu`](../packages/pluto-emu) · Pruebas: `tests/test_sdr_*.py` ·
 > Hardware: [`sdr/hardware.md`](sdr/hardware.md) · Ensayo en el banco: [`sdr/checklist-banco.md`](sdr/checklist-banco.md)
 
 ## Problema
@@ -32,7 +33,7 @@ El receptor (`Receptor`) hace, en orden:
 3. **Timing.** Correlación cruzada con la forma de onda conocida del LTF (filtro adaptado más correlación): el pico
    da el inicio de la trama con resolución de una muestra. Después, filtro acoplado RRC y diezmado como en el Lab 3.
 4. **CFO fino en cascada.** Fase de la correlación del LTF consigo mismo con retardos de 8 y 32 símbolos: el primero
-   tiene rango para el residuo del grueso y el segundo, la precisión. Queda un error de pocos Hz.
+   tiene rango para el residuo del grueso y el segundo, la precisión. Queda un error de decenas de Hz (en el emulador, hasta unos 30 Hz entre tramas; en el banco, de 9 a 32 Hz), que absorbe el lazo de Costas.
 5. **Fase y amplitud** del canal con el LTF conocido: resuelven la ambigüedad de 90° de QPSK.
 6. **Costas QPSK.** Lazo PI de segundo orden que sigue la fase residual símbolo a símbolo sobre el payload.
 
@@ -82,8 +83,8 @@ con el TX encendido; la de EVM, de las decisiones después de sincronizar.
 
 En las seis condiciones los dos detectaron 20/20 tramas sin errores. La potencia sigue a la ganancia; la EVM se
 estanca (≈ 17–20 dB en QPSK desde TX −20, ≈ 35 dB en Manchester desde TX −30): el enlace lo limita el piso de EVM del
-equipo y del receptor (timing de una muestra, sin interpolador), no el ruido. En QPSK el emulador coincide con el banco
-en 1 dB; en Manchester queda 4–7 dB arriba por EVM. El modo `emu-medido` usa un canal calibrado con estas mediciones
+equipo y del receptor (timing de una muestra, sin interpolador), no el ruido. En QPSK el emulador genérico (`emu`) coincide con el banco
+en 1 dB; en Manchester queda 4–7 dB arriba por EVM, y el perfil medido hasta 9 dB a TX −30 dB. El modo `emu-medido` usa un canal calibrado con estas mediciones
 (piso de ruido, ruido del TX, meseta de EVM).
 
 **Cerca del límite.** Bajando el TX de a 10 dB con QPSK: sin errores hasta −30 dB; a −40 dB, BER 1,4·10⁻⁴ con Eb/N0
